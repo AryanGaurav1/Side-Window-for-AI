@@ -1,0 +1,6 @@
+::highlight(side-window-chatgpt-asking) { background-color: #818cf880; }
+::highlight(side-window-chatgpt-marks) { background-color: #818cf838; }
+::highlight(side-window-claude-asking) { background-color: #d9775775; }
+::highlight(side-window-claude-marks) { background-color: #d9775736; }
+::highlight(side-window-gemini-asking) { background-color: #4f7cf775; }
+::highlight(side-window-gemini-marks) { background-color: #4f7cf736; }

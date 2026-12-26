@@ -1,0 +1,39 @@
+Privacy policy for Side Window for AI (ChatGPT, Claude & Gemini)
+
+Last updated: 27 December 2026
+
+Side Window for AI is a browser extension that automatically detects ChatGPT, Claude, or Gemini and lets you highlight text in an AI answer, ask a question about it, and read the reply in a small bubble on the same page. It is an independent project and is not made or endorsed by OpenAI, Anthropic, or Google.
+
+What the extension reads
+The extension works only on chatgpt.com, claude.ai, and gemini.google.com. When you ask a question, it reads the text you highlighted, the question you typed, and messages from the chat you have open. It then reads the AI's reply so it can show it in the bubble.
+
+Where that text goes
+Your question, the highlighted text, and the chat messages are sent only to the AI site you are currently reading (chatgpt.com, claude.ai, or gemini.google.com), through your own logged-in account, in a separate side chat. The first question can include the whole loaded chat, up to about 40,000 characters. Later questions normally include only nearby messages (up to about 8,000 characters). OpenAI, Anthropic, or Google handles that text under its own privacy policy.
+
+The developer does not receive any of it. The extension has no server, no analytics, no advertising, and no tracking.
+
+What is stored in your browser
+- The IDs of your chats (namespaced per provider: chatgpt, claude, or gemini), so each main chat can be matched with its question chat. They stay in your browser until you remove the extension.
+- The places you asked about: the text you highlighted, a few words around it, and your questions, so the marks can be shown again. Each stays until you remove its mark or remove the extension.
+- A question waiting to be sent, with its chat text. It is held in temporary session memory and removed once sent, or when you close the tab or browser.
+AI replies are shown on screen and are not stored by the extension.
+
+Permissions used
+- storage: remembers chat links, saved marks, and the temporary pending question queue.
+- activeTab: shows which AI site is active when you click the toolbar popup.
+- declarativeNetRequestWithHostAccess (https://gemini.google.com/* only): removes X-Frame-Options strictly on same-origin sub_frame requests where both initiator and request domain are gemini.google.com, so Gemini's side chat can load inside the same page. Third-party framing stays blocked.
+
+What the extension does not do
+- It does not read your passwords, cookies, or login tokens.
+- It does not run on any website other than chatgpt.com, claude.ai, and gemini.google.com.
+- It does not sell your data or share it with anyone else.
+- It does not use your data for anything except answering your questions.
+
+How to delete your data
+Open a mark and click the bin icon to delete that mark. Remove the extension to delete everything it stored locally. Side chats created in your ChatGPT, Claude, or Gemini history can be deleted directly inside those services.
+
+Limited Use
+The use of information received by this extension follows the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+Contact
+Open an issue on the project's GitHub repository or use the contact email shown on its Chrome Web Store listing.

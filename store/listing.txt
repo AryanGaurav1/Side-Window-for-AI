@@ -1,0 +1,67 @@
+COPY THESE INTO THE CHROME WEB STORE FORM
+
+=== STORE LISTING TAB ===
+
+Name:
+Side Window for AI (ChatGPT, Claude & Gemini)
+
+Description:
+Ask about any part of a ChatGPT, Claude, or Gemini answer without losing your place.
+
+One single extension that automatically detects which AI site you are using. Highlight the text you do not understand, click Ask Side Window, and type your question. The reply appears in a small bubble right there, so your main chat stays clean and you do not have to scroll back.
+
+- Works automatically on ChatGPT, Claude, and Gemini
+- Automatically matches each AI's theme color (Indigo, Terracotta, Blue)
+- Short, simple replies in a draggable bubble beside the text
+- Follow-up questions in the same bubble
+- A mark stays beside the text so you can reopen the answer later
+- Keeps your chat links and marks separated per AI provider
+- Understands the chat you are reading (up to ~40,000 chars on the first doubt)
+- Light and dark mode
+- Free, no extra account, no server, and no API key
+
+Good to know:
+- Questions are sent automatically from your own ChatGPT, Claude, or Gemini account. They count towards your message limit and are kept in a separate chat in your history.
+- Your first question also sends the loaded text of the open chat so the reply fits what you are reading.
+- You need to be logged in to the AI site you are using.
+
+This is an independent project. It is not made or endorsed by OpenAI, Anthropic, or Google.
+
+Category: Education
+Language: English
+Store icon: icon-128.png
+Screenshot: screenshot-1280x800.png
+Small promo tile: tile-440x280.png
+
+=== PRIVACY TAB ===
+
+Single purpose:
+Lets the user highlight text in a ChatGPT, Claude, or Gemini answer, ask a question about it, and read the reply in a bubble on the same page.
+
+Why "storage" is needed:
+Remembers which side chat belongs to which main chat (namespaced per AI provider) and which text the user asked about, so marks can be shown again. Also briefly holds a question in session memory until sent.
+
+Why "activeTab" is needed:
+Lets the toolbar popup display which AI site (ChatGPT, Claude, or Gemini) is active on the current tab when the user clicks the extension icon.
+
+Why "declarativeNetRequestWithHostAccess" + host access to https://gemini.google.com/* is needed:
+Gemini sends X-Frame-Options: DENY, which blocks loading its own side chat in a same-origin iframe. A single static rule removes X-Frame-Options strictly on sub_frame requests where both initiatorDomains and requestDomains are gemini.google.com. Third-party framing remains blocked. ChatGPT and Claude self-frame natively.
+
+Remote code: No, I am not using remote code.
+
+Data usage: tick "Website content" and "Personal communications". Leave the rest empty.
+
+Privacy policy URL: the link to your page with the text from store/privacy-policy.txt
+
+=== DISTRIBUTION TAB ===
+
+Payments: Free
+Visibility: Unlisted or Public
+Regions: All
+
+=== TEST INSTRUCTIONS TAB ===
+
+1. Log in to chatgpt.com, claude.ai, or gemini.google.com and open a chat with an answer.
+2. Highlight some text in the answer and click the Ask Side Window button that appears.
+3. Type a question and press Enter. The reply appears in a bubble beside the text.
+4. Click the toolbar icon to confirm the popup shows the auto-detected AI site.

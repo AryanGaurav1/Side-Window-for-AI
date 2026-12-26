@@ -1,0 +1,4 @@
+node_modules/
+*.zip
+!/side-window-all.zip
+_metadata/
