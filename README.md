@@ -52,7 +52,7 @@ A small pin stays in the margin beside the highlighted line, even after reloadin
 
 ## Install
 
-You need Chrome on a computer (version 120+).
+You need Chrome or Brave on a computer (version 120+).
 
 1. **[Download side-window-all.zip](https://github.com/AryanGaurav1/side-window-for-ai/raw/main/side-window-all.zip)** and unzip it. *(Or clone this repo — `manifest.json` is at the root too.)*
 2. Open `chrome://extensions`.
@@ -62,7 +62,7 @@ You need Chrome on a computer (version 120+).
 
 ![Side Window for AI installed in Chrome](share/photos/0-install-page.png)
 
-Don't delete the unzipped folder. Chrome needs it.
+Don't delete the unzipped folder. Chrome and Brave needs it.
 
 *(If you previously installed the separate ChatGPT, Claude, or Gemini Side Window extensions, disable or remove them so you don't get duplicate buttons.)*
 
@@ -84,14 +84,6 @@ Don't delete the unzipped folder. Chrome needs it.
 
 No server, no analytics, and no tracking. Your marks, chat links, and questions stay only in your browser — AI replies are never stored. The extension never reads your passwords, cookies, or login tokens.
 
-| Permission | Why it is used |
-| --- | --- |
-| `storage` | Saves per-provider chat links, highlight anchors, and the temporary pending question queue |
-| `activeTab` | Shows which AI is detected when you click the toolbar popup |
-| `declarativeNetRequestWithHostAccess` (`https://gemini.google.com/*` only) | Removes `X-Frame-Options` strictly on same-origin `sub_frame` requests where both initiator and request domain are `gemini.google.com`, because Gemini blocks self-framing with `X-Frame-Options: DENY`. Third-party framing remains blocked |
-
-[Full privacy policy](store/privacy-policy.txt)
-
 ## Not working?
 
 - **"Manifest file is missing"?** Choose the folder that has **`manifest.json`** directly inside it.
@@ -99,16 +91,6 @@ No server, no analytics, and no tracking. Your marks, chat links, and questions 
 - **"Needs your attention"?** Click **Show ChatGPT / Claude / Gemini** inside the bubble and log in.
 - **Duplicate buttons?** Disable the older separate ChatGPT, Claude, or Gemini Side Window extensions.
 - **Anything else?** Reload the page and ask again.
-
-## Development
-
-```bash
-npm install
-npm test
-npm run typecheck
-npm run build
-```
-
 ---
 
 This is an independent project. It is not made or endorsed by OpenAI, Anthropic, or Google.
