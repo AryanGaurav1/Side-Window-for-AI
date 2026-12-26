@@ -54,7 +54,7 @@ A small pin stays in the margin beside the highlighted line, even after reloadin
 
 You need Chrome on a computer (version 120+).
 
-1. **[Download side-window-all.zip](side-window-all.zip)** and unzip it. *(Or clone this repo — `manifest.json` is at the root too.)*
+1. **[Download side-window-all.zip](https://github.com/AryanGaurav1/side-window-for-ai/raw/main/side-window-all.zip)** and unzip it. *(Or clone this repo — `manifest.json` is at the root too.)*
 2. Open `chrome://extensions`.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and choose the unzipped folder (the one with **`manifest.json`** directly inside).
