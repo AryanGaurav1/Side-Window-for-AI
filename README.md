@@ -77,9 +77,6 @@ Don't delete the unzipped folder. Chrome and Brave needs it.
 
 - Your doubts are sent from your own ChatGPT, Claude, or Gemini account and count towards your message limit.
 - They are kept in a separate side chat in your history.
-- The first doubt sends the loaded text of the open chat (up to ~40,000 characters) so the reply fits. Later doubts include only nearby messages (up to ~8,000 characters).
-- The extension sends doubts and reads replies automatically in your browser. OpenAI's [terms](https://openai.com/policies/terms-of-use/), Anthropic's [terms](https://www.anthropic.com/legal/consumer-terms), and Google's [terms](https://policies.google.com/terms) may restrict automated access, so use it at your own risk.
-
 ## Privacy & Permissions
 
 No server, no analytics, and no tracking. Your marks, chat links, and questions stay only in your browser — AI replies are never stored. The extension never reads your passwords, cookies, or login tokens.
@@ -93,4 +90,4 @@ No server, no analytics, and no tracking. Your marks, chat links, and questions 
 - **Anything else?** Reload the page and ask again.
 ---
 
-This is an independent project. It is not made or endorsed by OpenAI, Anthropic, or Google.
+This is an independent project. Solution of a genuine problem.
